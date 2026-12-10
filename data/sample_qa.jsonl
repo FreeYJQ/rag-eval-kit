@@ -1,0 +1,12 @@
+{"id":"q01","query":"标准服务包含哪些硬件","relevant_ids":["d1"],"relevance":{"d1":1.0},"answer":"包含柜体、门锁、温控模块与年度巡检 [1]。"}
+{"id":"q02","query":"数据保留期多久","relevant_ids":["d2"],"relevance":{"d2":1.0},"answer":"数据保留期为 90 天 [1]。"}
+{"id":"q03","query":"离线多久会告警","relevant_ids":["d3"],"relevance":{"d3":1.0},"answer":"离线超过 30 分钟触发告警 [1]。"}
+{"id":"q04","query":"告警响应时限是多少","relevant_ids":["d3"],"relevance":{"d3":1.0},"answer":"值班人员需在 15 分钟内响应 [1]。"}
+{"id":"q05","query":"存储环境温度要求","relevant_ids":["d4"],"relevance":{"d4":1.0},"answer":"温度保持在 5 至 35 摄氏度 [1]。"}
+{"id":"q06","query":"湿度上限是多少","relevant_ids":["d4"],"relevance":{"d4":1.0},"answer":"湿度不高于 80% [1]。"}
+{"id":"q07","query":"企业版权限能力","relevant_ids":["d5"],"relevance":{"d5":1.0},"answer":"支持单点登录、操作审计与分部门权限 [1]。"}
+{"id":"q08","query":"故障怎么赔付","relevant_ids":["d6"],"relevance":{"d6":1.0},"answer":"单次故障免当月服务费 [1]。"}
+{"id":"q09","query":"年度赔付上限","relevant_ids":["d6"],"relevance":{"d6":1.0},"answer":"年度不超过三个月服务费 [1]。"}
+{"id":"q10","query":"温控模块和巡检属于服务吗","relevant_ids":["d1"],"relevance":{"d1":1.0},"answer":"属于标准服务内容 [1]。"}
+{"id":"q11","query":"是否支持私有化部署","relevant_ids":[],"relevance":{},"answer":"资料中未提供私有化部署信息，无法回答。"}
+{"id":"q12","query":"能否自动删除过期数据","relevant_ids":["d2"],"relevance":{"d2":1.0},"answer":"用户可选择立即删除或续期 [1]。"}
